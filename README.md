@@ -78,27 +78,6 @@ fio Benchmark
                              |
                   NAND Flash Emulator
 ```
-
----
-
-# 📂 Repository Structure
-
-```text
-.
-├── host/
-├── ssd/
-│   ├── learnedftl/
-│   ├── mapping/
-│   ├── gc/
-│   └── buffer/
-├── include/
-├── scripts/
-├── Makefile
-└── README.md
-```
-
-> Update this directory tree to match your repository structure.
-
 ---
 
 # 🚀 Getting Started
@@ -122,24 +101,6 @@ git clone https://github.com/seokjihoon/LeaST.git
 ```bash
 make
 ```
-
-## Load NVMeVirt
-
-```bash
-sudo insmod nvmevirt.ko
-dmesg | tail
-```
-
----
-
-# 🧪 Evaluation
-
-Example random write workload:
-
-```bash
-fio --name=randwrite     --filename=/dev/nvme0n1     --rw=randwrite     --bs=4k     --iodepth=32     --runtime=30     --time_based
-```
-
 ---
 
 # 🙏 Acknowledgements
@@ -149,8 +110,3 @@ fio --name=randwrite     --filename=/dev/nvme0n1     --rw=randwrite     --bs=4k 
 - Open-source storage systems community
 
 ---
-
-# 📄 License
-
-This project follows the license of the original NVMeVirt project unless stated otherwise.
-
